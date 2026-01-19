@@ -1,0 +1,9 @@
+video {
+    width: 100%;
+    background: #000;
+}
+
+button {
+    position: fixed;
+    bottom: 10px;
+}
